@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ثبات</string>
+    <string name="w_stats">ثبات: الإحصائيات</string>
+    <string name="w_new">ثبات: مدخل جديد</string>
+    <string name="w_remind">ثبات: التذكيرات</string>
+    <string name="w_habits">ثبات: العادات</string>
+</resources>

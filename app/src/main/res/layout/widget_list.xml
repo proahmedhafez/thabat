@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp" android:background="@drawable/widget_bg">
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" android:paddingBottom="2dp" />
+    <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#B3FFFFFF" android:textSize="12sp" android:visibility="gone" />
+    <LinearLayout android:id="@+id/r1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical" android:layout_marginTop="3dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:background="@drawable/widget_cell_bg">
+        <TextView android:id="@+id/a1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textAlignment="textStart" android:textDirection="firstStrong" />
+        <TextView android:id="@+id/b1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#7FD8C6" android:textSize="12sp" android:maxLines="1" android:textAlignment="textStart" android:textDirection="firstStrong" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/r2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical" android:layout_marginTop="3dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:background="@drawable/widget_cell_bg">
+        <TextView android:id="@+id/a2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textAlignment="textStart" android:textDirection="firstStrong" />
+        <TextView android:id="@+id/b2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#7FD8C6" android:textSize="12sp" android:maxLines="1" android:textAlignment="textStart" android:textDirection="firstStrong" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/r3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical" android:layout_marginTop="3dp" android:paddingStart="10dp" android:paddingEnd="10dp" android:background="@drawable/widget_cell_bg">
+        <TextView android:id="@+id/a3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:textAlignment="textStart" android:textDirection="firstStrong" />
+        <TextView android:id="@+id/b3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#7FD8C6" android:textSize="12sp" android:maxLines="1" android:textAlignment="textStart" android:textDirection="firstStrong" />
+    </LinearLayout>
+</LinearLayout>

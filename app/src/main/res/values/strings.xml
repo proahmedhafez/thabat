@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Thabat</string>
+    <string name="w_stats">Thabat: Statistics</string>
+    <string name="w_new">Thabat: New entry</string>
+    <string name="w_remind">Thabat: Reminders</string>
+    <string name="w_habits">Thabat: Habits</string>
+</resources>
